@@ -10,7 +10,7 @@ environment: ""
 
 image:
   # 태그(:xxx) 없이 이름만. App 저장소 promote job 의 env.IMAGE 와 같아야 한다
-  repository: ghcr.io/cstpeace0191/todo-gemini-agent-workflow
+  repository: ghcr.io/yoonhaejeong/todo-gemini-agent-workflow
   # 반드시 커밋 SHA. envs/<env>/values.yaml 에서 덮어쓴다 (비어 있으면 렌더링 실패)
   tag: ""
   pullPolicy: IfNotPresent
